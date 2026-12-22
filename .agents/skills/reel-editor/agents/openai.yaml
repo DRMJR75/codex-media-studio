@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reel Editor"
+  short_description: "Build or revise a frame-accurate vertical edit"
+  default_prompt: "Use $reel-editor to assemble a review cut from my approved shot list."

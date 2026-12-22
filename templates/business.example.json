@@ -1,0 +1,5 @@
+{
+  "brand":{"name":"Example Studio","primary":"#102030","accent":"#FF8020","voice":"Friendly and specific"},
+  "audio":{"gain_db":0,"music_db":-18},
+  "qc":{"freeze_seconds":1,"sync_ms":60}
+}

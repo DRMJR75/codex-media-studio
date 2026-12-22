@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competitive Intelligence"
+  short_description: "Compare public examples across relevant competitors"
+  default_prompt: "Use $competitive-intelligence to compare recent public posts and suggest a hook test."

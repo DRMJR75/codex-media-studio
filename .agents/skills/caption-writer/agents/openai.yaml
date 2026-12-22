@@ -1,0 +1,4 @@
+interface:
+  display_name: "Caption Writer"
+  short_description: "Write post copy in the selected brand’s voice"
+  default_prompt: "Use $caption-writer to write the caption for my finished reel."

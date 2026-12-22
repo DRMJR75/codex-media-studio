@@ -1,0 +1,4 @@
+interface:
+  display_name: "Music Director"
+  short_description: "Choose and document music that fits the edit and rights"
+  default_prompt: "Use $music-director to choose a suitable cleared track and map its cues."

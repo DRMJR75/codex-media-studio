@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Graphics"
+  short_description: "Design timed visual cues, overlays and a matching cover"
+  default_prompt: "Use $motion-graphics to create a branded cover and readable timed overlays."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Performance Analyst"
+  short_description: "Compare owned reel performance at similar ages"
+  default_prompt: "Use $performance-analyst to analyze my exported insights and propose one test."

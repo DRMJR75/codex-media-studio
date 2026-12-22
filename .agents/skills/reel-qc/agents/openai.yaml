@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reel QC"
+  short_description: "Inspect timing, speech, visuals and export quality"
+  default_prompt: "Use $reel-qc to check my encoded revision and report any blockers."

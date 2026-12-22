@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delivery"
+  short_description: "Package a verified reel, cover and caption locally"
+  default_prompt: "Use $delivery to prepare a local handoff for this revision."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Studio Architect"
+  short_description: "Interview a business owner and set up their media studio"
+  default_prompt: "Use $studio-architect to build my private media studio profile from my website and a short interview."

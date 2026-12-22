@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publisher"
+  short_description: "Review or explicitly publish a verified social package"
+  default_prompt: "Use $publisher to prepare an account-specific publication preview."

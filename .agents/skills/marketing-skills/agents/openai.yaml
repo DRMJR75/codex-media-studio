@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Strategy"
+  short_description: "Match one audience need to proof and a next step"
+  default_prompt: "Use $marketing-skills to shape a short audience and messaging brief."

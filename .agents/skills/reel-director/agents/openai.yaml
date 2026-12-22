@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reel Director"
+  short_description: "Plan a complete reel from a brief and raw footage"
+  default_prompt: "Use $reel-director to turn my footage into a reel with a clear payoff."

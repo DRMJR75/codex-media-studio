@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Codex Media Studio</title>
+  <desc id="desc">Vertical sunset frames above a layered editing timeline with a sound wave and playhead.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f86651"/><stop offset="1" stop-color="#ffc88b"/>
+    </linearGradient>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#504e97"/><stop offset="1" stop-color="#f5a4a1"/>
+    </linearGradient>
+    <pattern id="ticks" width="24" height="8" patternUnits="userSpaceOnUse"><path d="M1 0v8" stroke="#5c6c77" stroke-width="2"/></pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#30414c"/></pattern>
+    <clipPath id="a"><rect x="740" y="84" width="112" height="199" rx="10"/></clipPath>
+    <clipPath id="b"><rect x="867" y="39" width="156" height="277" rx="12"/></clipPath>
+    <clipPath id="c"><rect x="1038" y="84" width="112" height="199" rx="10"/></clipPath>
+  </defs>
+  <rect width="1280" height="420" fill="#101b25"/>
+  <path fill="url(#dots)" d="M630 0H1280V420H630Z"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(67 58)" fill="#bbf487">
+      <path d="M0 0h14v6H6v22h8v6H0zm41 0H27v6h8v22h-8v6h14zM15 9l14 8-14 8z"/>
+      <text x="62" y="24" font-size="20" font-weight="bold" letter-spacing="4">VIDEO PRODUCTION</text>
+    </g>
+    <g fill="#faf6ee" font-size="93" font-weight="bold" letter-spacing="-4">
+      <text x="61" y="191">Codex</text>
+      <text x="61" y="279">Media Studio</text>
+    </g>
+    <text x="67" y="353" fill="#c4d4dd" font-size="28">From camera roll to first cut.</text>
+  </g>
+  <g clip-path="url(#a)">
+    <rect x="740" y="84" width="112" height="199" fill="url(#dusk)"/>
+    <circle cx="814" cy="148" r="17" fill="#fff1cd"/>
+    <path fill="#6e6197" d="M735 205l43-26 20 14 59-40v135H735z"/>
+    <path fill="#383b62" d="M735 163l68 62 52-8v71H735z"/>
+    <path fill="#262e49" d="M735 211l32 20 89 25v32H735z"/>
+  </g>
+  <g clip-path="url(#c)">
+    <rect x="1038" y="84" width="112" height="199" fill="#8fd3ca"/>
+    <circle cx="1075" cy="175" r="27" fill="#ffe5aa"/>
+    <path fill="#429192" d="M1032 222l79-78 44 32v116h-123z"/>
+    <path fill="#1c585e" d="M1032 196l72 25 61-32v99h-133z"/>
+    <path fill="#153941" d="M1032 264l122-39v64h-122z"/>
+  </g>
+  <g clip-path="url(#b)">
+    <rect x="867" y="39" width="156" height="277" fill="url(#sky)"/>
+    <circle cx="944" cy="138" r="46" fill="#ffedbb"/>
+    <path fill="#df584d" d="M860 186l52-33 39 20 74-58v210H860z"/>
+    <path fill="#993c50" d="M855 125l115 84 63-37v150H855z"/>
+    <path fill="#582f4a" d="M855 234l78-27 99 33v80H855z"/>
+    <path fill="#2a263e" d="M855 202l54 34 38 11 86-32v113H855z"/>
+    <path fill="#ffb084" d="M946 235q-37 11 3 24t-46 60h37q69-50 13-64t-7-20"/>
+    <path fill="none" stroke="#fff7e8" stroke-width="2" d="M881 72V54h18m92 0h18v18M881 283v18h18m92 0h18v-18"/>
+  </g>
+  <rect x="695" y="328" width="505" height="8" fill="url(#ticks)"/>
+  <g fill="#8671cc"><rect x="695" y="344" width="151" height="17" rx="4"/><rect x="852" y="344" width="179" height="17" rx="4" fill="#ff896a"/><rect x="1037" y="344" width="163" height="17" rx="4" fill="#6bbcb4"/></g>
+  <path stroke="#bbf487" stroke-width="3" stroke-linecap="round" d="M698 378v2 M704 376v6 M710 376v6 M716 370v18 M722 370v18 M728 378v2 M734 370v18 M740 369v20 M746 376v6 M752 376v6 M758 378v2 M764 376v6 M770 376v6 M776 370v18 M782 370v18 M788 378v2 M794 370v18 M800 369v20 M806 376v6 M812 376v6 M818 377v4 M824 376v6 M830 377v4 M836 370v18 M842 370v18 M848 377v4 M854 370v18 M860 369v20 M866 375v8 M872 376v6 M878 377v4 M884 377v4 M890 377v4 M896 371v16 M902 370v18 M908 377v4 M914 370v18 M920 368v22 M926 375v8 M932 375v8 M938 376v6 M944 377v4 M950 377v4 M956 371v16 M962 370v18 M968 377v4 M974 370v18 M980 368v22 M986 375v8 M992 375v8 M998 376v6 M1004 377v4 M1010 377v4 M1016 371v16 M1022 370v18 M1028 377v4 M1034 370v18 M1040 368v22 M1046 374v10 M1052 375v8 M1058 375v8 M1064 378v2 M1070 377v4 M1076 372v14 M1082 370v18 M1088 376v6 M1094 370v18 M1100 368v22 M1106 374v10 M1112 375v8 M1118 375v8 M1124 378v2 M1130 378v2 M1136 372v14 M1142 370v18 M1148 376v6 M1154 370v18 M1160 368v22 M1166 374v10 M1172 375v8 M1178 374v10 M1184 378v2 M1190 378v2 M1196 373v12"/>
+  <path d="M970 321h16l-8 10zM978 327v70" fill="#fff" stroke="#fff" stroke-width="2"/>
+</svg>

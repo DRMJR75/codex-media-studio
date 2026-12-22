@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audio Production"
+  short_description: "Clean dialogue and balance aligned audio stems"
+  default_prompt: "Use $audio-production to compare dialogue cleanup and prepare a natural mix."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Viral Hooks"
+  short_description: "Choose a truthful opening tied to the actual payoff"
+  default_prompt: "Use $viral-hooks to choose the strongest opening for my footage."
