@@ -1,5 +1,9 @@
 # Release notes
 
+## Unreleased
+
+- Music Director and Publisher now wait for a choice from three songs when using native Instagram music. The [offline helper](docs/INSTAGRAM_MUSIC.md) preserves the order and checks account, date, duration and duplicate songs.
+
 ## 0.1.0-beta.1 · December 22, 2026
 
 The first preview brings a business interview, editing tools and local review packages together in Codex.

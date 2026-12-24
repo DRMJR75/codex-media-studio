@@ -20,6 +20,8 @@ Built by **Donnie McDaniel** on [Reel Kit](https://github.com/donnfelker/reel-ki
 
 The interview gives you a sample opening, two hooks and a caption before you approve a profile. You can pause and come back. For a one-off edit, ask for generic defaults and skip the interview.
 
+**Using Instagram music?** Ask for [three native song choices](docs/INSTAGRAM_MUSIC.md). Review the previews and choose by number before publishing. You can try the selection step offline with fictional data.
+
 **Want to try it without personal footage?** The [local demo](docs/SETUP.md#test-the-production-package) generates a test chart and tone, cuts a three-second video, adds a timed title and packages the result. No social account is needed.
 
 ## A first cut in three messages
